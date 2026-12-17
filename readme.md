@@ -71,6 +71,7 @@ Every team tool has a free plan for a handful of people. The best one is usually
 
 - [EasyRetro](https://easyretro.io) - Simple boards for looking back on a sprint.
 - [Parabol](https://www.parabol.co) - Open-source retrospectives and estimation.
+- [Standup Tools](https://standup.tools/) - Collaborative retrospective boards with voting and follow-up actions; one free retrospective per team each month.
 
 ## The guides
 
