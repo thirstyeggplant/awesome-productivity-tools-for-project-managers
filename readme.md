@@ -66,6 +66,7 @@ Every team tool has a free plan for a handful of people. The best one is usually
 - [Slack](https://slack.com) - Team chat.
 - [Loom](https://www.loom.com) - A recorded update in place of a meeting.
 - [Confluence](https://www.atlassian.com/software/confluence) - A team wiki for plans and decisions.
+- [Cotton](https://www.heycotton.app/for/business-operations) - A Chrome extension that gives every project its own page, puts the numbers on one dashboard, sums up Slack and writes the weekly memo, with changes waiting for your yes (free tier with 1,000 credits, then paid plans).
 
 ## Retrospectives
 
